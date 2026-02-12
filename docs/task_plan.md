@@ -7,14 +7,16 @@
 - [ ] Add basic project README
 
 ## Phase 1 - Frontend setup
-- [ ] Initialize React + TypeScript + Vite app in `web/`
-- [ ] Configure basic project structure under `web/src`
-- [ ] Add a simple home page with placeholder text
+- [x] Scaffold React + TypeScript + Vite app in `web/`
+- [x] Install dependencies and verify local dev server (`npm run dev`)
+- [x] Replace default template with a minimal app shell
+- [x] Configure basic project structure under `web/src`
+- [x] Add a simple home page with placeholder text
 
 ## Phase 2 - Data model and sample data
-- [ ] Define an initial JSON schema for KV cache dumps
-- [ ] Add sample KV cache JSON files under `data/samples/`
-- [ ] Implement TypeScript types for the schema in `web/`
+- [x] Define an initial JSON schema for KV cache dumps
+- [x] Add sample KV cache JSON files under `data/samples/`
+- [x] Implement TypeScript types for the schema in `web/`
 
 ## Phase 3 - Basic visualizations
 - [ ] Implement file selection or sample selection

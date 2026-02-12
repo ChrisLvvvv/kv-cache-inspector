@@ -1,0 +1,42 @@
+{
+  "schema_version": "0.1",
+  "meta": {
+    "model_name": "demo-llm-small",
+    "dtype": "float16",
+    "bytes_per_element": 2,
+    "batch_size": 1,
+    "sequence_length": 128
+  },
+  "layers": [
+    {
+      "layer_index": 0,
+      "num_heads": 2,
+      "head_dim": 16,
+      "key": {
+        "shape": [1, 2, 128, 16],
+        "bytes_total": 8192,
+        "bytes_by_head": [4096, 4096]
+      },
+      "value": {
+        "shape": [1, 2, 128, 16],
+        "bytes_total": 8192,
+        "bytes_by_head": [4096, 4096]
+      }
+    },
+    {
+      "layer_index": 1,
+      "num_heads": 2,
+      "head_dim": 16,
+      "key": {
+        "shape": [1, 2, 128, 16],
+        "bytes_total": 8192,
+        "bytes_by_head": [3072, 5120]
+      },
+      "value": {
+        "shape": [1, 2, 128, 16],
+        "bytes_total": 8192,
+        "bytes_by_head": [3072, 5120]
+      }
+    }
+  ]
+}
